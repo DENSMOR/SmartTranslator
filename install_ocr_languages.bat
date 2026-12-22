@@ -1,0 +1,3 @@
+@echo off
+echo Installing Windows OCR language packs (ru-RU, en-US). Admin rights are required...
+powershell -NoProfile -ExecutionPolicy Bypass -Command "Start-Process powershell -Verb RunAs -ArgumentList '-NoProfile -ExecutionPolicy Bypass -File \"%~dp0install_ocr_languages.ps1\"'"
